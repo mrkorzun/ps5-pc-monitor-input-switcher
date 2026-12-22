@@ -1,6 +1,6 @@
 ﻿# Перемикання монітора між PS5 і ПК з Windows
 
-[English](README.md) · [Русский](README.ru.md) · **Українська** · [Español](README.es.md) · [العربية](README.ar.md)
+[English](README.md) · [Русский](README.ru.md) · **Українська** · [Español](README.es.md) · [العربية](README.ar.md) · [MIT](LICENSE)
 
 Працюєте за комп’ютером і граєте на PS5 на одному моніторі? PS5 Switch дозволяє змінювати джерело сигналу з клавіатури або автоматично, коли консоль з’являється в мережі.
 

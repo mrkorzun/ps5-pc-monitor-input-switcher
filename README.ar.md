@@ -2,7 +2,7 @@
 
 # تبديل مدخل الشاشة بين PS5 والكمبيوتر على نظام Windows
 
-[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Español](README.es.md) · **العربية**
+[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Español](README.es.md) · **العربية** · [MIT](LICENSE)
 
 هل تستخدم الشاشة نفسها للعمل على الكمبيوتر واللعب على PS5؟ يتيح لك PS5 Switch تغيير مصدر الصورة من لوحة المفاتيح أو تلقائيًا عندما يظهر جهاز PS5 على الشبكة.
 

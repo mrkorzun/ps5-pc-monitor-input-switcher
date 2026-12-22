@@ -1,6 +1,6 @@
 ﻿# Cambio de entrada del monitor entre PS5 y PC con Windows
 
-[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · **Español** · [العربية](README.ar.md)
+[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · **Español** · [العربية](README.ar.md) · [MIT](LICENSE)
 
 ¿Usas el mismo monitor para trabajar en el PC y jugar a la PS5? PS5 Switch cambia la entrada de vídeo desde el teclado o automáticamente cuando la consola aparece en la red.
 

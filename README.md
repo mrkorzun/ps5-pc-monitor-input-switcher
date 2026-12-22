@@ -1,6 +1,6 @@
 ﻿# PS5 & PC Monitor Input Switcher for Windows
 
-**English** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Español](README.es.md) · [العربية](README.ar.md)
+**English** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Español](README.es.md) · [العربية](README.ar.md) · [MIT](LICENSE)
 
 Use one monitor for work on your PC and games on your PS5? PS5 Switch changes the video input without making you reach for the monitor buttons. Switch from your keyboard or have the monitor show HDMI automatically when your console comes online.
 
