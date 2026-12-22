@@ -1,97 +1,97 @@
-﻿# Автоматическое переключение входа монитора между PS5 и ПК на Windows
+﻿# PS5 & PC Monitor Input Switcher for Windows
 
-**Русский** · [English](README.en.md)
+**English** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Español](README.es.md) · [العربية](README.ar.md)
 
-Один монитор для работы на ПК и игр на PS5? PS5 Switch меняет источник изображения без кнопок на корпусе монитора. Можно переключаться с клавиатуры или настроить автоматический переход на HDMI, когда консоль появляется в сети.
+Use one monitor for work on your PC and games on your PS5? PS5 Switch changes the video input without making you reach for the monitor buttons. Switch from your keyboard or have the monitor show HDMI automatically when your console comes online.
 
-## Совместимость
+## Compatibility
 
-Подойдут **мониторы любых производителей**, если они позволяют менять видеовход через DDC/CI. Для возврата на ПК монитор должен принимать команды через DisplayPort, пока показывает HDMI. Поддержка зависит от модели.
+**Monitors from any brand** can work if they support input switching over DDC/CI. To switch back to the PC, the monitor must accept commands over DisplayPort while displaying HDMI. Support varies by model.
 
-- Скрипт работает на ПК с Windows и управляет основным монитором. Оставьте ПК включённым и не переводите его в спящий режим во время игры.
-- По умолчанию ПК подключён к DisplayPort, а PS5 — к HDMI того же монитора.
-- Для автоматического режима ПК должен получать ответы на ping от PS5 по локальной сети. Для горячих клавиш сеть не нужна.
+- The script runs on a Windows PC and controls the primary monitor. Keep the PC on and awake while playing.
+- The default setup uses DisplayPort for the PC and HDMI for the PS5 on the same monitor.
+- Automatic switching requires the PS5 to respond to pings from the PC on your local network. Keyboard shortcuts work offline.
 
-## Первое подключение с нуля
+## First-time setup
 
-Устанавливать программу нужно только на ПК. Клавиатуру оставьте подключённой к компьютеру. Если хотите переключаться только клавишами, выполните шаги 1–3 и переходите к установке. Для автоматического режима выполните также шаги 4–5.
+Only the PC needs software. Keep your keyboard connected to the PC. For keyboard shortcuts alone, follow steps 1–3 and skip to Installation. For automatic switching, follow steps 4–5 as well.
 
-### 1. Подключите два кабеля к одному монитору
+### 1. Connect both devices to one monitor
 
-Выключите устройства перед подключением. Найдите подписи возле разъёмов.
+Turn off the devices before connecting the cables. Check the labels beside the ports.
 
 ~~~text
-ПК  (DP / DisplayPort) ─── кабель DisplayPort ──► монитор (DP IN)
-PS5 (HDMI OUT)         ─── кабель HDMI ─────────► монитор (HDMI 1)
+PC  (DP / DisplayPort) ─── DisplayPort cable ──► Monitor (DP IN)
+PS5 (HDMI OUT)         ─── HDMI cable ─────────► Monitor (HDMI 1)
 ~~~
 
-- Если ПК уже подключён через DisplayPort, оставьте кабель на месте. На настольном ПК с отдельной видеокартой используйте её выход.
-- Второй конец кабеля от PS5 вставьте в монитор. Запомните номер HDMI. Если свободен только HDMI 2, для скрипта может понадобиться другой код входа.
-- Если на мониторе нет DisplayPort или у ноутбука только HDMI, эта схема без изменений не подойдёт. Сначала проверьте доступные входы и поддержку DDC/CI для вашего подключения.
+- If your PC already uses DisplayPort, leave it connected. On a desktop with a dedicated graphics card, use the output on that card.
+- Plug the other end of the PS5 cable into the monitor. Remember the HDMI number. If only HDMI 2 is available, you may need to change the input code in the script.
+- If the monitor has no DisplayPort or your laptop only has HDMI, this setup will need adjustments. Check your available inputs and DDC/CI support for your connection first.
 
-### 2. Проверьте изображение без программы
+### 2. Check both pictures before installing anything
 
-1. Включите монитор, ПК и PS5. Найдите кнопку или маленький джойстик снизу либо сзади монитора.
-2. Откройте **Источник / Input / Source** и выберите **DisplayPort**. Должен появиться рабочий стол Windows.
-3. Выберите тот HDMI, куда подключили PS5. Должно появиться меню консоли. Если видите «Нет сигнала», проверьте питание, номер входа и оба конца кабеля.
-4. В меню монитора найдите **DDC/CI** (часто в разделе «Система» или «Другие настройки») и выберите **Вкл. / On**. Эта функция позволяет компьютеру менять вход. Если пункта нет, проверьте инструкцию к модели — функция может быть включена постоянно.
-5. Вернитесь на DisplayPort. Запомните, как это сделать кнопкой, на случай если клавиши не сработают.
+1. Turn on the monitor, PC and PS5. Find the button or small joystick under the monitor or on the back.
+2. Open **Input / Source** and select **DisplayPort**. You should see the Windows desktop.
+3. Select the HDMI port you used for the PS5. You should see the console home screen. If you see “No signal”, check the power, input number and both ends of the cable.
+4. Find **DDC/CI** in the monitor menu, often under **System** or **Other Settings**, and set it to **On**. This lets the PC change inputs. If there is no setting, check your model’s manual. It may be enabled permanently.
+5. Switch back to DisplayPort. Remember how to do this with the monitor buttons in case the shortcuts fail.
 
-### 3. Выберите основной экран в Windows
+### 3. Select the main display in Windows
 
-Если монитор один, пропустите этот шаг. Если их несколько, щёлкните правой кнопкой по рабочему столу → **Параметры экрана → Определить**. Выберите прямоугольник с номером нужного монитора. В разделе **Несколько дисплеев** отметьте **Сделать основным дисплеем**. Если флажок уже установлен, ничего менять не нужно.
+Skip this step if you have one monitor. Otherwise, right-click the desktop and choose **Display settings → Identify**. Select the rectangle matching the number on the target screen. Under **Multiple displays**, check **Make this my main display**. If already checked, leave it as is.
 
-### 4. Подключите ПК и PS5 к домашней сети
+### 4. Connect the PC and PS5 to your home network
 
-- **Роутер.** Используйте один домашний роутер. Можно подключить ПК кабелем, а PS5 по Wi-Fi. Гостевая сеть может блокировать связь между устройствами. Открывать порты на роутере не нужно.
-- **Windows.** Если сетевой кабель уже подключён к роутеру и сеть работает, оставьте всё как есть. Иначе нажмите значок сети у часов, выберите домашнюю сеть Wi-Fi, нажмите **Подключиться** и введите пароль.
-- **PS5.** Выберите HDMI на мониторе. С помощью геймпада откройте шестерёнку вверху справа → **Сеть → Настройки → Установить соединение с Интернетом**. Выберите домашний Wi-Fi и введите пароль либо подключите кабель от роутера к порту LAN консоли и выберите проводное соединение. [Инструкция Sony](https://www.playstation.com/ru-ru/support/connectivity/internet-connect-playstation/).
+- **Router.** Use the same home router. The PC can use Ethernet while the PS5 uses Wi-Fi. Avoid guest networks that isolate devices. No port forwarding is needed.
+- **Windows.** If your wired connection already works, leave it alone. Otherwise, click the network icon near the clock, select your home Wi-Fi, click **Connect** and enter the password.
+- **PS5.** Switch the monitor to HDMI. Use the controller to select the gear at the top right, then **Network → Settings → Set Up Internet Connection**. Select your home Wi-Fi and enter the password, or connect a cable from the router to the console’s LAN port and select the wired connection. [Sony setup guide](https://www.playstation.com/en-us/support/connectivity/internet-connect-playstation/).
 
-### 5. Найдите адрес PS5 и проверьте связь
+### 5. Find the PS5 address and test the connection
 
-1. На PS5 откройте **Настройки → Сеть → Состояние соединения → Просмотреть состояние соединения**. Названия могут немного отличаться. Запишите **IPv4-адрес** — четыре числа через точки, например `192.168.1.42`. Используйте свой адрес консоли. Строки DNS, шлюз и MAC не подходят.
-2. Оставьте PS5 включённой. Выберите DisplayPort на мониторе. В Windows нажмите **Win + R**, введите `cmd` и нажмите **Enter**.
-3. Введите `ping 192.168.1.42`, подставив свой адрес, и нажмите **Enter**. Ответы с временем и TTL означают, что ПК видит консоль. При тайм-ауте или сообщении о недоступности проверьте адрес и домашнюю сеть. Пока связи нет, можно пользоваться горячими клавишами.
+1. On PS5, open **Settings → Network → Connection Status → View Connection Status**. Write down the **IPv4 address**, four numbers separated by dots, such as `192.168.1.42`. Use your console’s own address. Ignore the DNS, gateway and MAC fields.
+2. Leave the PS5 on. Switch the monitor to DisplayPort. In Windows press **Win + R**, type `cmd` and press **Enter**.
+3. Type `ping 192.168.1.42` using your own PS5 address and press **Enter**. Replies showing time and TTL mean the PC can reach the console. If requests time out or the host is unreachable, check the address and home network. Keyboard shortcuts still work without a network connection.
 
-## Установка
+## Installation
 
-Чтобы распаковать ZIP, нажмите **Win + E**, откройте «Загрузки», щёлкните правой кнопкой по архиву → **Извлечь всё**. Выберите папку и нажмите **Извлечь**. Запускайте файлы из открывшейся папки.
+To extract a ZIP, press **Win + E**, open Downloads, right-click the ZIP and choose **Extract All**. Choose a folder and click **Extract**. Run the files from the extracted folder.
 
-1. В меню самого монитора включите DDC/CI, если такая настройка есть.
-2. Выберите вариант установки и распакуйте архив в постоянную папку с правом записи, например в «Документы».
-   - **С GitHub** — [скачайте исходники ZIP](https://github.com/mrkorzun/ps5-pc-monitor-input-switcher/archive/refs/heads/main.zip), установите [AutoHotkey v2](https://www.autohotkey.com/) и дважды щёлкните по `AutoHotkey64.ahk`.
-   - **Если у вас есть Portable для 64-разрядной Windows** — запустите `AutoHotkey64.exe` из распакованной папки. Файл `AutoHotkey64.ahk` должен лежать рядом.
-3. Найдите значок скрипта в области уведомлений Windows рядом с часами. При первом запуске скрипт также добавит себя в автозагрузку.
+1. Enable DDC/CI in the monitor’s on-screen menu if the setting is available.
+2. Choose an option and extract the ZIP to a permanent folder you can write to, such as Documents.
+   - **From GitHub** — [download the source ZIP](https://github.com/mrkorzun/ps5-pc-monitor-input-switcher/archive/refs/heads/main.zip), install [AutoHotkey v2](https://www.autohotkey.com/) and double-click `AutoHotkey64.ahk`.
+   - **If you have the portable ZIP for 64-bit Windows** — run `AutoHotkey64.exe` from the extracted folder. Keep `AutoHotkey64.ahk` beside it.
+3. Look for the script icon in the Windows notification area near the clock. The first launch also adds a Windows startup shortcut.
 
-## Как переключаться с клавиатуры ПК
+## Switch with your PC keyboard
 
-| Клавиши | Действие |
+| Shortcut | Action |
 | --- | --- |
-| **Ctrl + Alt + P** | Показать PS5 |
-| **Ctrl + Alt + O** | Вернуться на ПК (буква O) |
-| **Esc** | Вернуться на ПК, если скрипт считает активным вход PS5 |
+| **Ctrl + Alt + P** | Show the PS5 |
+| **Ctrl + Alt + O** | Return to the PC (letter O) |
+| **Esc** | Return to the PC when the script detects the PS5 input |
 
-Сначала включите PS5 и попробуйте переключиться туда и обратно. Если оба направления работают, можно настроить автоматический режим.
+Turn on your PS5 and try switching both ways before setting up automatic switching.
 
-## Автоматическое переключение
+## Automatic switching
 
-В Проводнике включите отображение расширений файлов. В Windows 11 выберите **Вид → Показать → Расширения имён файлов**, в Windows 10 — вкладку **Вид → Расширения имён файлов**.
+Show file extensions in File Explorer. In Windows 11 choose **View → Show → File name extensions**. In Windows 10 check **File name extensions** on the **View** tab.
 
-1. Возьмите IPv4-адрес из шага 5.
-2. В папке со скриптом выделите `ps5_ip.example.txt`, нажмите **Ctrl + C**, затем **Ctrl + V**. Выделите копию, нажмите **F2**, затем **Ctrl + A**, введите `ps5_ip.txt` и нажмите **Enter**. Проверьте, что в конце только одно `.txt`.
-3. Откройте копию в Блокноте. Нажмите **Ctrl + A**, введите только адрес PS5 без слова ping и нажмите **Ctrl + S**. Закройте Блокнот.
-4. Щёлкните правой кнопкой по значку скрипта и выберите **Reload Script**. Чтобы оставить только горячие клавиши, переименуйте `ps5_ip.txt` и снова перезагрузите скрипт.
+1. Use the IPv4 address from step 5.
+2. In the script folder select `ps5_ip.example.txt`, press **Ctrl + C**, then **Ctrl + V**. Select the copy, press **F2**, then **Ctrl + A**, type `ps5_ip.txt` and press **Enter**. Check that the name ends in just one `.txt`.
+3. Open the copy in Notepad. Press **Ctrl + A**, type only the PS5 address without the word ping and press **Ctrl + S**. Close Notepad.
+4. Right-click the script icon and choose **Reload Script**. To use shortcuts only, rename `ps5_ip.txt` and reload again.
 
-Каждые 3 секунды ПК отправляет ping. При первом ответе монитор переключается на PS5. Если ответ пропал, пока выбран вход PS5, скрипт возвращает изображение с ПК. Если вернуться на ПК вручную, скрипт дождётся, пока консоль пропадёт из сети и снова появится.
+The PC pings the console every 3 seconds. The first reply switches the monitor to the PS5. A missed reply while the PS5 input is active switches it back to the PC. If you return to the PC manually, the script waits for the console to go offline and come back online before switching again.
 
-Скрипт отслеживает доступность по сети. PS5 может отвечать в режиме покоя, а одного пропущенного ответа во время игры достаточно для возврата на ПК.
+The script tracks network availability. The console may still respond in rest mode, and a single missed reply during a game can switch you back to the PC.
 
-## Если что-то не работает
+## Troubleshooting
 
-- **Вход не меняется.** Проверьте DDC/CI и подключите монитор напрямую к ПК. Посмотрите результат команды в `log.txt`. Журнал может содержать локальный IP-адрес.
-- **Выбирается другой порт.** В начале `AutoHotkey64.ahk` заданы коды входов VCP `0x60` — `CODE_PC := 15` (DisplayPort) и `CODE_PS5 := 17` (HDMI). Сверьте их с кодами портов вашей модели, при необходимости измените и выберите **Reload Script**.
-- **Не получается вернуться на ПК.** Выберите DisplayPort кнопкой монитора. Некоторые модели игнорируют команды от неактивного входа.
+- **The input stays the same.** Check DDC/CI and connect the monitor directly to your PC. Check `log.txt` for the command result. The log may contain your local IP address.
+- **The wrong port appears.** The VCP `0x60` input codes at the top of `AutoHotkey64.ahk` default to `CODE_PC := 15` (DisplayPort) and `CODE_PS5 := 17` (HDMI). Check the port codes for your model, edit them if needed and choose **Reload Script**.
+- **You can’t switch back.** Select DisplayPort using the monitor buttons. Some models ignore commands from an inactive input.
 
-## Как остановить скрипт и убрать автозапуск
+## Stop the script and remove it from startup
 
-Выберите **Exit** в меню значка скрипта. Нажмите **Win + R**, введите `shell:startup` и удалите ярлык `PS5-PC switch.lnk`. При следующем ручном запуске скрипт создаст его снова. Если переносите папку, удалите старый ярлык до запуска из нового места.
+Choose **Exit** from the script icon menu. Press **Win + R**, enter `shell:startup` and delete `PS5-PC switch.lnk`. The next manual launch recreates the shortcut. If you move the folder, delete the old shortcut before launching from the new location.
