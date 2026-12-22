@@ -1,4 +1,4 @@
-﻿# PS5 Switch для Windows
+﻿# Автоматическое переключение входа монитора между PS5 и ПК на Windows
 
 **Русский** · [English](README.en.md)
 
@@ -59,7 +59,7 @@ PS5 (HDMI OUT)         ─── кабель HDMI ─────────�
 
 1. В меню самого монитора включите DDC/CI, если такая настройка есть.
 2. Выберите вариант установки и распакуйте архив в постоянную папку с правом записи, например в «Документы».
-   - **С GitHub** — [скачайте исходники ZIP](https://github.com/mrkorzun/ps5-switch/archive/refs/heads/main.zip), установите [AutoHotkey v2](https://www.autohotkey.com/) и дважды щёлкните по `AutoHotkey64.ahk`.
+   - **С GitHub** — [скачайте исходники ZIP](https://github.com/mrkorzun/ps5-pc-monitor-input-switcher/archive/refs/heads/main.zip), установите [AutoHotkey v2](https://www.autohotkey.com/) и дважды щёлкните по `AutoHotkey64.ahk`.
    - **Если у вас есть Portable для 64-разрядной Windows** — запустите `AutoHotkey64.exe` из распакованной папки. Файл `AutoHotkey64.ahk` должен лежать рядом.
 3. Найдите значок скрипта в области уведомлений Windows рядом с часами. При первом запуске скрипт также добавит себя в автозагрузку.
 

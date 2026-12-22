@@ -1,4 +1,4 @@
-﻿# PS5 Switch for Windows
+﻿# PS5 & PC Monitor Input Switcher for Windows
 
 [Русский](README.md) · **English**
 
@@ -59,7 +59,7 @@ To extract a ZIP, press **Win + E**, open Downloads, right-click the ZIP and cho
 
 1. Enable DDC/CI in the monitor’s on-screen menu if the setting is available.
 2. Choose an option and extract the ZIP to a permanent folder you can write to, such as Documents.
-   - **From GitHub** — [download the source ZIP](https://github.com/mrkorzun/ps5-switch/archive/refs/heads/main.zip), install [AutoHotkey v2](https://www.autohotkey.com/) and double-click `AutoHotkey64.ahk`.
+   - **From GitHub** — [download the source ZIP](https://github.com/mrkorzun/ps5-pc-monitor-input-switcher/archive/refs/heads/main.zip), install [AutoHotkey v2](https://www.autohotkey.com/) and double-click `AutoHotkey64.ahk`.
    - **If you have the portable ZIP for 64-bit Windows** — run `AutoHotkey64.exe` from the extracted folder. Keep `AutoHotkey64.ahk` beside it.
 3. Look for the script icon in the Windows notification area near the clock. The first launch also adds a Windows startup shortcut.
 
