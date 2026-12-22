@@ -49,9 +49,9 @@ Skip this step if you have one monitor. Otherwise, right-click the desktop and c
 
 ### 5. Find the PS5 address and test the connection
 
-1. On PS5, open **Settings → Network → Connection Status → View Connection Status**. Write down the **IPv4 address**, four numbers separated by dots, such as `192.168.1.42`. Use your console’s own address. Ignore the DNS, gateway and MAC fields.
+1. On PS5, open **Settings → Network → Connection Status → View Connection Status**. Write down the **IPv4 address**, four numbers separated by dots, such as `192.0.2.10`. Use your console’s own address. Ignore the DNS, gateway and MAC fields.
 2. Leave the PS5 on. Switch the monitor to DisplayPort. In Windows press **Win + R**, type `cmd` and press **Enter**.
-3. Type `ping 192.168.1.42` using your own PS5 address and press **Enter**. Replies showing time and TTL mean the PC can reach the console. If requests time out or the host is unreachable, check the address and home network. Keyboard shortcuts still work without a network connection.
+3. Type `ping 192.0.2.10` using your own PS5 address and press **Enter**. Replies showing time and TTL mean the PC can reach the console. If requests time out or the host is unreachable, check the address and home network. Keyboard shortcuts still work without a network connection.
 
 ## Installation
 
@@ -74,6 +74,8 @@ To extract a ZIP, press **Win + E**, open Downloads, right-click the ZIP and cho
 Turn on your PS5 and try switching both ways before setting up automatic switching.
 
 ## Automatic switching
+
+The file `ps5_ip.example.txt` is a template. The script reads only `ps5_ip.txt`. Replace the example address `192.0.2.10` in your local copy with the IPv4 address of your PS5. Keep that copy and `log.txt` private.
 
 Show file extensions in File Explorer. In Windows 11 choose **View → Show → File name extensions**. In Windows 10 check **File name extensions** on the **View** tab.
 

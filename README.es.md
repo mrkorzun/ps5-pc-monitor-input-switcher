@@ -43,9 +43,9 @@ Omite este paso si solo tienes un monitor. Haz clic derecho en el escritorio y e
 
 ### 5. Averigua la dirección de la PS5 y comprueba la conexión
 
-1. En la PS5 abre **Ajustes → Red → Estado de conexión → Ver estado de conexión**. Anota la dirección IPv4 de tu consola, por ejemplo, `192.168.1.42`. Omite los campos DNS, puerta de enlace y MAC.
+1. En la PS5 abre **Ajustes → Red → Estado de conexión → Ver estado de conexión**. Anota la dirección IPv4 de tu consola, por ejemplo, `192.0.2.10`. Omite los campos DNS, puerta de enlace y MAC.
 2. Deja encendida la PS5. Selecciona DisplayPort. En Windows pulsa **Win + R**, escribe `cmd` y pulsa **Intro**.
-3. Escribe `ping 192.168.1.42` sustituyendo el ejemplo por tu dirección y pulsa **Intro**. Si ves respuestas con tiempo y TTL, hay conexión. Si se agota el tiempo o el destino es inaccesible, revisa la dirección y la red. Los atajos funcionan sin red.
+3. Escribe `ping 192.0.2.10` sustituyendo el ejemplo por tu dirección y pulsa **Intro**. Si ves respuestas con tiempo y TTL, hay conexión. Si se agota el tiempo o el destino es inaccesible, revisa la dirección y la red. Los atajos funcionan sin red.
 
 ## Instalación
 
@@ -65,6 +65,8 @@ Omite este paso si solo tienes un monitor. Haz clic derecho en el escritorio y e
 Enciende la PS5 y prueba ambos sentidos antes de activar el modo automático.
 
 ## Cambio automático
+
+El archivo `ps5_ip.example.txt` es una plantilla. El script solo lee `ps5_ip.txt`. En tu copia local sustituye el ejemplo `192.0.2.10` por la dirección IPv4 de tu PS5. No publiques esa copia ni el registro `log.txt`.
 
 1. En el Explorador de archivos de Windows 11 elige **Ver → Mostrar → Extensiones de nombre de archivo**. En Windows 10 marca esa opción en la pestaña **Vista**.
 2. En la carpeta del script selecciona `ps5_ip.example.txt` y pulsa **Ctrl + C** y después **Ctrl + V**. Selecciona la copia, pulsa **F2** y después **Ctrl + A**, escribe `ps5_ip.txt` y pulsa **Intro**. Comprueba que `.txt` solo aparezca una vez.
